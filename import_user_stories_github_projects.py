@@ -5,10 +5,10 @@ import sys
 from pathlib import Path
 
 
-OWNER = "rgap"
-REPO = "Coolbox-B2B-WebApp"
+OWNER = "Bry03ZT"
+REPO = "AVANCE-PROYECTO-3"
 FULL_REPO = f"{OWNER}/{REPO}"
-PROJECT_TITLE = "Coolbox B2B WebApp"
+PROJECT_TITLE = "AVANCE-PROYECTO-3"
 CSV_PATH = Path("user_stories.csv")
 COLUMNS = ["Product Backlog", "To Do", "In Progress", "Testing", "Done"]
 INITIAL_STATUS = "Product Backlog"
